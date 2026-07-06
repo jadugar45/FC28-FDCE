@@ -17,8 +17,8 @@ const Index = () => {
       <section className="relative h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=2400" 
-            alt="Luxury Garba Wear" 
+            src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=2400" 
+            alt="Authentic Gujarati Chaniya Choli" 
             className="w-full h-full object-cover scale-105 animate-slow-zoom"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
@@ -90,7 +90,7 @@ const Index = () => {
             
             <div className="grid grid-cols-2 gap-6">
               <div className="space-y-6 pt-12">
-                <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=600" className="rounded-[2rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700" alt="Detail 1" />
+                <img src="https://images.unsplash.com/photo-1610030469668-935142b96fe4?auto=format&fit=crop&q=80&w=600" className="rounded-[2rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700" alt="Detail 1" />
                 <img src="https://images.unsplash.com/photo-1595910129103-57b047393602?auto=format&fit=crop&q=80&w=600" className="rounded-[2rem] shadow-2xl" alt="Detail 2" />
               </div>
               <div className="space-y-6">
