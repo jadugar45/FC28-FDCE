@@ -72,8 +72,8 @@ const Index = () => {
                 <h2 className="text-4xl md:text-6xl font-bold text-primary leading-tight">
                   A Legacy of <br /> <span className="text-secondary italic">Craftsmanship</span>
                 </h2>
-                <p className="text-primary/60 text-lg leading-relaxed max-w-md">
-                  For years, Rangrasiya has been the silent partner in thousands of celebrations. Our pieces are not just rentals; they are stories of tradition, hand-selected from the finest artisans in Kutch and Ahmedabad.
+                <p className="text-primary/60 text-lg leading-relaxed max-w-xl">
+                  Rang Rasiya is where the vibrant spirit of Navratri meets timeless elegance. Based in Ontario, Canada, we specialize in premium Chaniya Choli rentals, offering a thoughtfully curated collection inspired by the rich traditions of Gujarat. Our mission is to make beautiful ethnic fashion affordable, accessible, and stress-free, so you can celebrate every Garba night with confidence. Every outfit is professionally cleaned, carefully maintained, and selected for its quality, comfort, and craftsmanship. With personalized service, tailoring expertise, and a passion for preserving Indian culture, Rang Rasiya delivers more than a rental—we help you create unforgettable festive memories, one twirl at a time.
                 </p>
                 <div className="grid grid-cols-2 gap-12 pt-8">
                   <div className="space-y-2">
