@@ -47,9 +47,6 @@ const Index = () => {
               <Button asChild size="lg" className="bg-[#e1c340] hover:bg-white text-primary font-bold px-12 py-8 rounded-full text-sm uppercase tracking-widest transition-all duration-500 hover:scale-105">
                 <Link to="/collection">Explore Collection</Link>
               </Button>
-              <Button asChild variant="outline" size="lg" className="border-white/30 text-white hover:bg-white hover:text-primary px-12 py-8 rounded-full text-sm uppercase tracking-widest transition-all duration-500">
-                <Link to="/how-it-works">The Process</Link>
-              </Button>
             </div>
           </div>
         </div>
@@ -75,16 +72,6 @@ const Index = () => {
                 <p className="text-primary/60 text-lg leading-relaxed max-w-xl">
                   Rang Rasiya is where the vibrant spirit of Navratri meets timeless elegance. Based in Ontario, Canada, we specialize in premium Chaniya Choli rentals, offering a thoughtfully curated collection inspired by the rich traditions of Gujarat. Our mission is to make beautiful ethnic fashion affordable, accessible, and stress-free, so you can celebrate every Garba night with confidence. Every outfit is professionally cleaned, carefully maintained, and selected for its quality, comfort, and craftsmanship. With personalized service, tailoring expertise, and a passion for preserving Indian culture, Rang Rasiya delivers more than a rental—we help you create unforgettable festive memories, one twirl at a time.
                 </p>
-                <div className="grid grid-cols-2 gap-12 pt-8">
-                  <div className="space-y-2">
-                    <h4 className="text-4xl font-bold text-primary">500+</h4>
-                    <p className="text-secondary text-[10px] uppercase tracking-widest font-bold">Celebrations Styled</p>
-                  </div>
-                  <div className="space-y-2">
-                    <h4 className="text-4xl font-bold text-primary">100%</h4>
-                    <p className="text-secondary text-[10px] uppercase tracking-widest font-bold">Hand-Embroidered</p>
-                  </div>
-                </div>
               </div>
             </div>
             
