@@ -29,7 +29,7 @@ const Index = () => {
             <div className="flex items-center gap-4">
               <div className="w-12 h-[1px] bg-[#e1c340]" />
               <span className="text-[#e1c340] text-[10px] md:text-xs uppercase tracking-[0.5em] font-sans-alt font-bold">
-                Est. 2018 • Ontario's Premier Boutique
+                Ontario's Premier Boutique
               </span>
             </div>
             
@@ -45,7 +45,7 @@ const Index = () => {
             
             <div className="flex flex-col sm:flex-row gap-6 pt-4">
               <Button asChild size="lg" className="bg-[#e1c340] hover:bg-white text-primary font-bold px-12 py-8 rounded-full text-sm uppercase tracking-widest transition-all duration-500 hover:scale-105">
-                <Link to="/collection">ExploreCollection</Link>
+                <Link to="/collection">Explore Collection</Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="border-white/30 text-white hover:bg-white hover:text-primary px-12 py-8 rounded-full text-sm uppercase tracking-widest transition-all duration-500">
                 <Link to="/how-it-works">The Process</Link>
@@ -163,5 +163,3 @@ const Index = () => {
 };
 
 export default Index;
-
-<dyad-chat-summary>Completing the homepage redesign with the authentic black and mustard-yellow Chaniya Choli hero image.</dyad-chat-summary>
