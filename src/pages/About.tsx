@@ -31,7 +31,7 @@ const About = () => {
               </h1>
               <div className="space-y-6 text-lg text-primary/70 leading-relaxed">
                 <p>
-                  Rang Rastiya was born out of a deep love for Gujarati heritage and the vibrant spirit of Navratri. Based in the heart of Ontario, we realized that many women in our community wanted to wear authentic, high-quality designer Chaniya Cholis but found it difficult to justify the high cost for a once-a-year celebration.
+                  Rangrasiya was born out of a deep love for Gujarati heritage and the vibrant spirit of Navratri. Based in the heart of Ontario, we realized that many women in our community wanted to wear authentic, high-quality designer Chaniya Cholis but found it difficult to justify the high cost for a once-a-year celebration.
                 </p>
                 <p>
                   We started as a small home-based boutique with just a dozen carefully selected pieces. Our mission is simple: to make luxury Indian fashion accessible through a premium rental service that feels like a high-end boutique experience.
@@ -60,7 +60,7 @@ const About = () => {
         <div className="mandala-bg absolute inset-0" />
         <div className="max-w-4xl mx-auto text-center relative z-10 px-4">
           <h2 className="text-3xl md:text-4xl font-bold mb-8 italic">"Fashion is about tradition, but style is about how you carry it."</h2>
-          <p className="text-secondary tracking-[0.3em] uppercase text-sm font-bold">— Rang Rastiya Boutique</p>
+          <p className="text-[#e1c340] tracking-[0.3em] uppercase text-sm font-bold">— Rangrasiya Boutique</p>
         </div>
       </section>
 
