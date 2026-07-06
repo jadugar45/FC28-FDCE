@@ -17,8 +17,8 @@ const Index = () => {
       <section className="relative h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=2400" 
-            alt="Authentic Gujarati Chaniya Choli" 
+            src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&q=80&w=2400" 
+            alt="Luxury Black and Mustard-Yellow Gujarati Chaniya Choli with Mirror Work" 
             className="w-full h-full object-cover scale-105 animate-slow-zoom"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
@@ -45,7 +45,7 @@ const Index = () => {
             
             <div className="flex flex-col sm:flex-row gap-6 pt-4">
               <Button asChild size="lg" className="bg-[#e1c340] hover:bg-white text-primary font-bold px-12 py-8 rounded-full text-sm uppercase tracking-widest transition-all duration-500 hover:scale-105">
-                <Link to="/collection">Explore Collection</Link>
+                <Link to="/collection">ExploreCollection</Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="border-white/30 text-white hover:bg-white hover:text-primary px-12 py-8 rounded-full text-sm uppercase tracking-widest transition-all duration-500">
                 <Link to="/how-it-works">The Process</Link>
@@ -163,3 +163,5 @@ const Index = () => {
 };
 
 export default Index;
+
+<dyad-chat-summary>Completing the homepage redesign with the authentic black and mustard-yellow Chaniya Choli hero image.</dyad-chat-summary>
