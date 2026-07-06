@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -34,7 +34,7 @@
     --input: 46 30% 85%;
     --ring: 340 66% 17%;
 
-    --radius: 1rem;
+    --radius: 1.5rem;
   }
 }
 
@@ -43,10 +43,10 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
     font-family: 'Playfair Display', serif;
-    background-image: radial-gradient(circle at 2px 2px, rgba(212, 175, 55, 0.05) 1px, transparent 0);
-    background-size: 40px 40px;
+    background-image: radial-gradient(circle at 2px 2px, rgba(212, 175, 55, 0.03) 1px, transparent 0);
+    background-size: 60px 60px;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-serif tracking-tight;
@@ -57,19 +57,40 @@
   font-family: 'Cinzel Decorative', cursive;
 }
 
+.font-sans-alt {
+  font-family: 'Inter', sans-serif;
+}
+
 .mandala-bg {
   background-image: url('https://www.transparenttextures.com/patterns/mandala.png');
-  opacity: 0.03;
+  opacity: 0.02;
 }
 
-.gold-gradient {
+.luxury-shadow {
+  box-shadow: 0 20px 50px -12px rgba(74, 15, 36, 0.08);
+}
+
+.luxury-border {
+  @apply border border-secondary/20;
+}
+
+.gold-gradient-text {
   background: linear-gradient(135deg, #D4AF37 0%, #F1D592 50%, #D4AF37 100%);
-}
-
-.text-gold {
-  color: #D4AF37;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .text-brand-gold {
   color: #e1c340;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-secondary/30 rounded-full;
 }

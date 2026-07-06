@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Star, ShieldCheck, Clock } from 'lucide-react';
+import { ArrowRight, Star, ShieldCheck, Clock, Sparkles } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
@@ -10,71 +10,130 @@ import { Button } from '@/components/ui/button';
 
 const Index = () => {
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-background">
       <Navbar />
       
-      {/* Hero Section */}
-      <section className="relative h-[85vh] flex items-center justify-center overflow-hidden">
+      {/* Hero Section - Editorial Style */}
+      <section className="relative h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=2000" 
-            alt="Garba Celebration" 
-            className="w-full h-full object-cover brightness-[0.4]"
+            src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=2400" 
+            alt="Luxury Garba Wear" 
+            className="w-full h-full object-cover scale-105 animate-slow-zoom"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-primary/40 to-primary/80" />
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
         </div>
         
-        <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
-          <div className="inline-block mb-6 px-4 py-1 border border-[#e1c340]/50 rounded-full">
-            <span className="text-[#e1c340] text-xs uppercase tracking-[0.3em]">Ontario's Premium Rental Boutique</span>
+        <div className="relative z-10 px-6 md:px-20 max-w-5xl">
+          <div className="space-y-8 animate-in fade-in slide-in-from-left duration-1000">
+            <div className="flex items-center gap-4">
+              <div className="w-12 h-[1px] bg-[#e1c340]" />
+              <span className="text-[#e1c340] text-[10px] md:text-xs uppercase tracking-[0.5em] font-sans-alt font-bold">
+                Est. 2018 • Ontario's Premier Boutique
+              </span>
+            </div>
+            
+            <h1 className="text-6xl md:text-9xl font-bold text-white leading-[0.9] tracking-tighter">
+              Celebrate <br /> 
+              <span className="text-[#e1c340] italic font-serif font-light">Navratri</span> <br />
+              in Style
+            </h1>
+            
+            <p className="text-lg md:text-xl text-white/70 font-light tracking-wide max-w-xl leading-relaxed">
+              Curated authentic Gujarati heritage wear. Experience the luxury of designer Chaniya Cholis for your most celebrated moments.
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-6 pt-4">
+              <Button asChild size="lg" className="bg-[#e1c340] hover:bg-white text-primary font-bold px-12 py-8 rounded-full text-sm uppercase tracking-widest transition-all duration-500 hover:scale-105">
+                <Link to="/collection">Explore Collection</Link>
+              </Button>
+              <Button asChild variant="outline" size="lg" className="border-white/30 text-white hover:bg-white hover:text-primary px-12 py-8 rounded-full text-sm uppercase tracking-widest transition-all duration-500">
+                <Link to="/how-it-works">The Process</Link>
+              </Button>
+            </div>
           </div>
-          <h1 className="text-5xl md:text-7xl font-bold text-background mb-6 leading-tight">
-            Celebrate Navratri <br /> <span className="text-[#e1c340] italic">in Style</span>
-          </h1>
-          <p className="text-xl text-background/80 mb-10 font-light tracking-wide max-w-2xl mx-auto">
-            Premium Chaniya Choli Rentals in Ontario. Experience the luxury of designer heritage wear without the designer price tag.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button asChild size="lg" className="bg-[#e1c340] hover:bg-[#e1c340]/90 text-primary font-bold px-10 py-7 rounded-full text-lg">
-              <Link to="/collection">Browse Collection</Link>
-            </Button>
-            <Button asChild variant="outline" size="lg" className="border-background text-background hover:bg-background hover:text-primary px-10 py-7 rounded-full text-lg">
-              <Link to="/how-it-works">How it Works</Link>
-            </Button>
+        </div>
+
+        {/* Scroll Indicator */}
+        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 animate-bounce opacity-50">
+          <span className="text-white text-[8px] uppercase tracking-[0.4em] font-sans-alt">Scroll</span>
+          <div className="w-[1px] h-12 bg-gradient-to-b from-white to-transparent" />
+        </div>
+      </section>
+
+      {/* Heritage Section */}
+      <section className="py-32 px-6 bg-white relative overflow-hidden">
+        <div className="mandala-bg absolute inset-0 opacity-[0.03]" />
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+            <div className="relative">
+              <div className="absolute -top-10 -left-10 w-64 h-64 bg-secondary/5 rounded-full blur-3xl" />
+              <div className="relative z-10 space-y-8">
+                <h2 className="text-4xl md:text-6xl font-bold text-primary leading-tight">
+                  A Legacy of <br /> <span className="text-secondary italic">Craftsmanship</span>
+                </h2>
+                <p className="text-primary/60 text-lg leading-relaxed max-w-md">
+                  For years, Rangrasiya has been the silent partner in thousands of celebrations. Our pieces are not just rentals; they are stories of tradition, hand-selected from the finest artisans in Kutch and Ahmedabad.
+                </p>
+                <div className="grid grid-cols-2 gap-12 pt-8">
+                  <div className="space-y-2">
+                    <h4 className="text-4xl font-bold text-primary">500+</h4>
+                    <p className="text-secondary text-[10px] uppercase tracking-widest font-bold">Celebrations Styled</p>
+                  </div>
+                  <div className="space-y-2">
+                    <h4 className="text-4xl font-bold text-primary">100%</h4>
+                    <p className="text-secondary text-[10px] uppercase tracking-widest font-bold">Hand-Embroidered</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div className="grid grid-cols-2 gap-6">
+              <div className="space-y-6 pt-12">
+                <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=600" className="rounded-[2rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700" alt="Detail 1" />
+                <img src="https://images.unsplash.com/photo-1595910129103-57b047393602?auto=format&fit=crop&q=80&w=600" className="rounded-[2rem] shadow-2xl" alt="Detail 2" />
+              </div>
+              <div className="space-y-6">
+                <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&q=80&w=600" className="rounded-[2rem] shadow-2xl" alt="Detail 3" />
+                <img src="https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&q=80&w=600" className="rounded-[2rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700" alt="Detail 4" />
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Features Section */}
-      <section className="py-24 px-4 bg-white">
+      {/* Features - Refined */}
+      <section className="py-32 px-6 bg-background">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">The Rangrasiya Experience</h2>
-            <div className="w-24 h-1 bg-[#e1c340] mx-auto" />
+          <div className="text-center mb-24 space-y-4">
+            <span className="text-secondary text-[10px] uppercase tracking-[0.5em] font-bold">The Experience</span>
+            <h2 className="text-4xl md:text-5xl font-bold text-primary">Why Choose Rangrasiya</h2>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-16">
             {[
               {
-                icon: <Star className="text-[#e1c340]" size={32} />,
-                title: "Premium Quality",
-                desc: "Handpicked, authentic Gujarati designs with intricate embroidery and premium fabrics."
+                icon: <Sparkles className="text-secondary" size={28} />,
+                title: "Curated Luxury",
+                desc: "Each ensemble is a masterpiece, vetted for authenticity and premium craftsmanship."
               },
               {
-                icon: <ShieldCheck className="text-[#e1c340]" size={32} />,
-                title: "Hassle-Free",
-                desc: "Simple rental process with transparent pricing and professional dry cleaning included."
+                icon: <ShieldCheck className="text-secondary" size={28} />,
+                title: "Seamless Trust",
+                desc: "Transparent policies and professional care ensure your peace of mind."
               },
               {
-                icon: <Clock className="text-[#e1c340]" size={32} />,
-                title: "Local Pickup",
-                desc: "Convenient pickup locations across Cambridge, Kitchener, and Waterloo areas."
+                icon: <Clock className="text-secondary" size={28} />,
+                title: "Bespoke Service",
+                desc: "Personalized styling consultations to help you find your perfect heritage look."
               }
             ].map((feature, i) => (
-              <div key={i} className="text-center p-8 rounded-3xl bg-background/50 border border-[#e1c340]/10 hover:shadow-xl transition-shadow">
-                <div className="flex justify-center mb-6">{feature.icon}</div>
-                <h3 className="text-xl font-bold mb-4 text-primary uppercase tracking-wider">{feature.title}</h3>
-                <p className="text-primary/70 leading-relaxed">{feature.desc}</p>
+              <div key={i} className="group text-center space-y-6 p-10 rounded-[3rem] hover:bg-white transition-all duration-500 hover:shadow-2xl border border-transparent hover:border-secondary/10">
+                <div className="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-500">
+                  {feature.icon}
+                </div>
+                <h3 className="text-xl font-bold text-primary uppercase tracking-widest">{feature.title}</h3>
+                <p className="text-primary/50 leading-relaxed font-light">{feature.desc}</p>
               </div>
             ))}
           </div>
@@ -82,13 +141,15 @@ const Index = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 px-4 bg-primary text-background relative overflow-hidden">
-        <div className="mandala-bg absolute inset-0" />
-        <div className="max-w-4xl mx-auto text-center relative z-10">
-          <h2 className="text-3xl md:text-5xl font-bold mb-8">Ready to find your perfect look?</h2>
-          <p className="text-xl text-background/70 mb-10">Our 2024 Navratri collection is now available for booking. Limited pieces available.</p>
-          <Button asChild size="lg" className="bg-[#e1c340] hover:bg-[#e1c340]/90 text-primary font-bold px-12 py-8 rounded-full text-xl">
-            <Link to="/collection" className="flex items-center gap-2">
+      <section className="py-32 px-6 bg-primary text-background relative overflow-hidden">
+        <div className="mandala-bg absolute inset-0 opacity-[0.05]" />
+        <div className="max-w-4xl mx-auto text-center relative z-10 space-y-10">
+          <h2 className="text-4xl md:text-7xl font-bold leading-tight">Your Heritage <br /> <span className="text-[#e1c340] italic">Awaits</span></h2>
+          <p className="text-xl text-background/60 font-light max-w-2xl mx-auto leading-relaxed">
+            Join the elite circle of women who celebrate with Rangrasiya. Our 2024 collection is now open for exclusive bookings.
+          </p>
+          <Button asChild size="lg" className="bg-[#e1c340] hover:bg-white text-primary font-bold px-16 py-10 rounded-full text-lg uppercase tracking-widest transition-all duration-500">
+            <Link to="/collection" className="flex items-center gap-3">
               View Collection <ArrowRight size={20} />
             </Link>
           </Button>

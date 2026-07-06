@@ -7,48 +7,54 @@ import WhatsAppButton from '@/components/WhatsAppButton';
 
 const About = () => {
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-background">
       <Navbar />
       
-      <section className="py-20 px-4">
+      <section className="pt-40 pb-32 px-6">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="relative">
-              <div className="absolute -top-4 -left-4 w-full h-full border-2 border-secondary rounded-[3rem] z-0" />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+            <div className="relative order-2 lg:order-1">
+              <div className="absolute -top-10 -left-10 w-full h-full border border-secondary/20 rounded-[3rem] z-0" />
               <img 
-                src="https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&q=80&w=1000" 
-                alt="Traditional Indian Wear" 
-                className="relative z-10 w-full h-[600px] object-cover rounded-[3rem] shadow-2xl"
+                src="https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&q=80&w=1200" 
+                alt="Heritage Craftsmanship" 
+                className="relative z-10 w-full h-[700px] object-cover rounded-[3rem] luxury-shadow"
               />
+              <div className="absolute -bottom-10 -right-10 bg-white p-10 rounded-[2rem] luxury-shadow z-20 hidden md:block max-w-xs">
+                <p className="text-primary italic text-lg leading-relaxed">
+                  "Our mission is to preserve the soul of Gujarati craftsmanship while making luxury accessible."
+                </p>
+              </div>
             </div>
             
-            <div className="space-y-8">
-              <div className="inline-block px-4 py-1 bg-secondary/10 border border-secondary/30 rounded-full">
-                <span className="text-secondary text-xs uppercase tracking-[0.3em] font-bold">Our Story</span>
+            <div className="space-y-12 order-1 lg:order-2">
+              <div className="space-y-6">
+                <span className="text-secondary text-[10px] uppercase tracking-[0.5em] font-bold">Our Legacy</span>
+                <h1 className="text-5xl md:text-7xl font-bold text-primary leading-[1.1]">
+                  Preserving <br /> <span className="text-secondary italic">Tradition</span>
+                </h1>
               </div>
-              <h1 className="text-4xl md:text-6xl font-bold text-primary leading-tight">
-                Preserving Tradition, <br /> <span className="text-secondary italic">Sharing Elegance</span>
-              </h1>
-              <div className="space-y-6 text-lg text-primary/70 leading-relaxed">
+              
+              <div className="space-y-8 text-lg text-primary/60 font-light leading-relaxed">
                 <p>
-                  Rangrasiya was born out of a deep love for Gujarati heritage and the vibrant spirit of Navratri. Based in the heart of Ontario, we realized that many women in our community wanted to wear authentic, high-quality designer Chaniya Cholis but found it difficult to justify the high cost for a once-a-year celebration.
+                  Rangrasiya was founded on the belief that heritage should be lived, not just remembered. Based in Ontario, we bridge the gap between the artisanal heart of India and the vibrant celebrations of our local community.
                 </p>
                 <p>
-                  We started as a small home-based boutique with just a dozen carefully selected pieces. Our mission is simple: to make luxury Indian fashion accessible through a premium rental service that feels like a high-end boutique experience.
+                  What began as a private collection of handpicked ensembles has evolved into Ontario's premier destination for authentic Chaniya Choli rentals. We specialize in pieces that carry the weight of history—intricate mirror work, hand-woven fabrics, and designs that have graced celebrations for generations.
                 </p>
                 <p>
-                  Every outfit in our collection is handpicked for its intricate embroidery, quality fabric, and timeless design. We believe that every woman deserves to feel like a queen during Garba, and we are here to help you find that perfect look.
+                  Every outfit in our boutique is a testament to our commitment to quality. We don't just rent clothes; we provide the confidence and elegance that comes with wearing a true masterpiece of Indian fashion.
                 </p>
               </div>
               
-              <div className="grid grid-cols-2 gap-8 pt-8 border-t border-secondary/20">
-                <div>
-                  <h4 className="text-3xl font-bold text-primary">10+</h4>
-                  <p className="text-secondary uppercase tracking-widest text-xs font-bold">Premium Outfits</p>
+              <div className="grid grid-cols-2 gap-12 pt-12 border-t border-secondary/10">
+                <div className="space-y-2">
+                  <h4 className="text-5xl font-bold text-primary">10+</h4>
+                  <p className="text-secondary text-[10px] uppercase tracking-[0.3em] font-bold">Masterpiece Ensembles</p>
                 </div>
-                <div>
-                  <h4 className="text-3xl font-bold text-primary">100%</h4>
-                  <p className="text-secondary uppercase tracking-widest text-xs font-bold">Authentic Designs</p>
+                <div className="space-y-2">
+                  <h4 className="text-5xl font-bold text-primary">100%</h4>
+                  <p className="text-secondary text-[10px] uppercase tracking-[0.3em] font-bold">Authentic Heritage</p>
                 </div>
               </div>
             </div>
@@ -56,11 +62,16 @@ const About = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-primary text-background relative overflow-hidden">
-        <div className="mandala-bg absolute inset-0" />
-        <div className="max-w-4xl mx-auto text-center relative z-10 px-4">
-          <h2 className="text-3xl md:text-4xl font-bold mb-8 italic">"Fashion is about tradition, but style is about how you carry it."</h2>
-          <p className="text-[#e1c340] tracking-[0.3em] uppercase text-sm font-bold">— Rangrasiya Boutique</p>
+      <section className="py-40 bg-primary text-background relative overflow-hidden">
+        <div className="mandala-bg absolute inset-0 opacity-[0.05]" />
+        <div className="max-w-4xl mx-auto text-center relative z-10 px-6 space-y-12">
+          <h2 className="text-4xl md:text-6xl font-bold italic leading-tight">
+            "Fashion is the armor to survive the reality of everyday life."
+          </h2>
+          <div className="flex flex-col items-center gap-4">
+            <div className="w-12 h-[1px] bg-[#e1c340]" />
+            <p className="text-[#e1c340] tracking-[0.5em] uppercase text-xs font-bold">The Rangrasiya Philosophy</p>
+          </div>
         </div>
       </section>
 
