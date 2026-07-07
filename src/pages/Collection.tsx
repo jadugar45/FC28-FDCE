@@ -72,6 +72,8 @@ const outfits = [
 ];
 
 const Collection = () => {
+  const phoneNumber = "15482554545"; // Updated to +1 548 255 4545
+
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Navbar />
@@ -109,7 +111,7 @@ const Collection = () => {
                   <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
                     <Button 
                       className="bg-white text-primary hover:bg-secondary hover:text-white rounded-full px-8 py-6 font-bold uppercase tracking-widest text-xs transition-all duration-500 translate-y-4 group-hover:translate-y-0"
-                      onClick={() => window.open(`https://wa.me/1234567890?text=I'm interested in renting ${outfit.name} (${outfit.id})`, '_blank')}
+                      onClick={() => window.open(`https://wa.me/${phoneNumber}?text=I'm interested in renting ${outfit.name} (${outfit.id})`, '_blank')}
                     >
                       Quick Inquiry
                     </Button>
@@ -139,7 +141,7 @@ const Collection = () => {
                   <Button 
                     variant="ghost"
                     className="w-full group/btn flex items-center justify-between text-primary/60 hover:text-primary p-0 h-auto"
-                    onClick={() => window.open(`https://wa.me/1234567890?text=I'm interested in renting ${outfit.name} (${outfit.id})`, '_blank')}
+                    onClick={() => window.open(`https://wa.me/${phoneNumber}?text=I'm interested in renting ${outfit.name} (${outfit.id})`, '_blank')}
                   >
                     <span className="text-[10px] uppercase tracking-[0.3em] font-bold">Book on WhatsApp</span>
                     <ArrowUpRight size={16} className="group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1 transition-transform" />
@@ -159,7 +161,10 @@ const Collection = () => {
                 Our collection is constantly evolving with new arrivals from India's finest designers. If you have a specific vision, contact our stylists for a private consultation.
               </p>
             </div>
-            <Button className="bg-primary hover:bg-secondary text-white rounded-full px-12 py-8 font-bold uppercase tracking-widest text-sm transition-all duration-500">
+            <Button 
+              className="bg-primary hover:bg-secondary text-white rounded-full px-12 py-8 font-bold uppercase tracking-widest text-sm transition-all duration-500"
+              onClick={() => window.open(`https://wa.me/${phoneNumber}?text=Hello! I would like to book a private styling consultation.`, '_blank')}
+            >
               Contact Stylist
             </Button>
           </div>
