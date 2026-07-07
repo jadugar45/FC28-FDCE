@@ -24,16 +24,16 @@ const Index = () => {
           <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
         </div>
         
-        <div className="relative z-10 px-6 md:px-20 max-w-5xl">
-          <div className="space-y-8 animate-in fade-in slide-in-from-left duration-1000">
-            <div className="flex items-center gap-4">
+        <div className="relative z-10 px-6 md:px-20 max-w-5xl pt-20 md:pt-0">
+          <div className="space-y-6 md:space-y-10 animate-in fade-in slide-in-from-left duration-1000">
+            <div className="flex items-center gap-4 mb-2 md:mb-4">
               <div className="w-12 h-[1px] bg-[#e1c340]" />
               <span className="text-[#e1c340] text-[10px] md:text-xs uppercase tracking-[0.5em] font-sans-alt font-bold">
                 Ontario's Premier Boutique
               </span>
             </div>
             
-            <h1 className="text-6xl md:text-9xl font-bold text-white leading-[0.9] tracking-tighter">
+            <h1 className="text-6xl md:text-8xl lg:text-9xl font-bold text-white leading-[0.95] md:leading-[1.05] tracking-tighter">
               Celebrate <br /> 
               <span className="text-[#e1c340] italic font-serif font-light">Navratri</span> <br />
               in Style
