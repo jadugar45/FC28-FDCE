@@ -80,7 +80,7 @@ const Collection = () => {
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
             <div className="space-y-4">
-              <span className="text-secondary text-[10px] uppercase tracking-[0.5em] font-bold">The 2024 Edit</span>
+              <span className="text-secondary text-[10px] uppercase tracking-[0.5em] font-bold">The 2026 Edit</span>
               <h1 className="text-5xl md:text-7xl font-bold text-primary">Our Collection</h1>
               <p className="text-primary/50 max-w-xl text-lg font-light leading-relaxed">
                 A curated selection of heritage ensembles, each handpicked for its timeless elegance and artisanal detail.
