@@ -133,7 +133,7 @@ const Index = () => {
         <div className="max-w-4xl mx-auto text-center relative z-10 space-y-10">
           <h2 className="text-4xl md:text-7xl font-bold leading-tight">Your Heritage <br /> <span className="text-[#e1c340] italic">Awaits</span></h2>
           <p className="text-xl text-background/60 font-light max-w-2xl mx-auto leading-relaxed">
-            Join the elite circle of women who celebrate with Rangrasiya. Our 2024 collection is now open for exclusive bookings.
+            Join the elite circle of women who celebrate with Rangrasiya. Our 2026 collection is now open for exclusive bookings.
           </p>
           <Button asChild size="lg" className="bg-[#e1c340] hover:bg-white text-primary font-bold px-16 py-10 rounded-full text-lg uppercase tracking-widest transition-all duration-500">
             <Link to="/collection" className="flex items-center gap-3">
