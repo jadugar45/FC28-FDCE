@@ -17,62 +17,7 @@ const Index = () => {
       <section className="relative h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/hero-chaniya-choli.png" 
-            alt="Luxury Gujarati Chaniya Choli with Heritage Embroidery" 
-            className="w-full h-full object-cover scale-105 animate-slow-zoom"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
-        </div>
-        
-        <div className="relative z-10 px-6 md:px-20 max-w-5xl pt-24 md:pt-32">
-          <div className="space-y-8 md:space-y-12 animate-in fade-in slide-in-from-left duration-1000">
-            <div className="flex items-center gap-4 mb-4 md:mb-6">
-              <div className="w-12 h-[1px] bg-[#e1c340]" />
-              <span className="text-[#e1c340] text-[10px] md:text-xs uppercase tracking-[0.5em] font-sans-alt font-bold">
-                Ontario's Premier Boutique
-              </span>
-            </div>
-            
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white leading-tight md:leading-[1.1] tracking-tighter">
-              Celebrate <br /> 
-              <span className="text-[#e1c340] italic font-serif font-light">Navratri</span> <br />
-              in Style
-            </h1>
-            
-            <p className="text-lg md:text-xl text-white/70 font-light tracking-wide max-w-xl leading-relaxed">
-              Curated authentic Gujarati heritage wear. Experience the luxury of designer Chaniya Cholis for your most celebrated moments.
-            </p>
-            
-            <div className="flex flex-col sm:flex-row gap-6 pt-4">
-              <Button asChild size="lg" className="bg-[#e1c340] hover:bg-white text-primary font-bold px-12 py-8 rounded-full text-sm uppercase tracking-widest transition-all duration-500 hover:scale-105">
-                <Link to="/collection">Explore Collection</Link>
-              </Button>
-            </div>
-          </div>
-        </div>
-
-        {/* Scroll Indicator */}
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 animate-<dyad-write path="src/pages/Index.tsx" description="Completing the Index.tsx file with the new hero image.">
-"use client";
-
-import React from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight, Star, ShieldCheck, Clock, Sparkles } from 'lucide-react';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
-import WhatsAppButton from '@/components/WhatsAppButton';
-import { Button } from '@/components/ui/button';
-
-const Index = () => {
-  return (
-    <div className="min-h-screen flex flex-col bg-background">
-      <Navbar />
-      
-      {/* Hero Section - Editorial Style */}
-      <section className="relative h-screen flex items-center overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img 
-            src="/hero-chaniya-choli.png" 
+            src="dyad-media://media/peaceful-meerkat-crawl/.dyad/media/74b8f862701f6b7a0e1af21c64aecd6cbee03bc5439048473ebd6c40a1eaa437.png" 
             alt="Luxury Gujarati Chaniya Choli with Heritage Embroidery" 
             className="w-full h-full object-cover scale-105 animate-slow-zoom"
           />
