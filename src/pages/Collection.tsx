@@ -8,9 +8,17 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Info, ArrowUpRight } from 'lucide-react';
 
-// Import local images from the Final folder in the project root
-import localImg2 from '../../Final/local-img-2.png';
-import localImg3 from '../../Final/local-img-3.png';
+// Import all local images from the Final folder in the project root
+import img1 from '../../Final/2.1.png';
+import img2 from '../../Final/BB-PTC-021.png';
+import img3 from '../../Final/BW-PTC-006.png';
+import img4 from '../../Final/GR-FLR-040.png';
+import img5 from '../../Final/RR-MRR-010.png';
+import img6 from '../../Final/RR-PTC-016.png';
+import img7 from '../../Final/RW-MRR-021.png';
+import img8 from '../../Final/RW-PTC-042.png';
+import img9 from '../../Final/WB-MRR-011.png';
+import img10 from '../../Final/WW-PTC-031.png';
 
 const outfits = [
   {
@@ -21,7 +29,7 @@ const outfits = [
     price: "$85",
     deposit: "$100",
     available: true,
-    image: localImg3
+    image: img6
   },
   {
     id: "RR-002",
@@ -31,7 +39,7 @@ const outfits = [
     price: "$95",
     deposit: "$100",
     available: true,
-    image: localImg2
+    image: img2
   },
   {
     id: "RR-003",
@@ -41,7 +49,7 @@ const outfits = [
     price: "$110",
     deposit: "$150",
     available: false,
-    image: "https://images.unsplash.com/photo-1595910129103-57b047393602?auto=format&fit=crop&q=80&w=800"
+    image: img8
   },
   {
     id: "RR-004",
@@ -51,7 +59,7 @@ const outfits = [
     price: "$80",
     deposit: "$100",
     available: true,
-    image: "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&q=80&w=800"
+    image: img4
   },
   {
     id: "RR-005",
@@ -61,7 +69,7 @@ const outfits = [
     price: "$120",
     deposit: "$150",
     available: true,
-    image: "https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&q=80&w=800"
+    image: img9
   },
   {
     id: "RR-006",
@@ -71,7 +79,47 @@ const outfits = [
     price: "$90",
     deposit: "$100",
     available: true,
-    image: "https://images.unsplash.com/photo-1610030469668-935142b96fe4?auto=format&fit=crop&q=80&w=800"
+    image: img5
+  },
+  {
+    id: "RR-007",
+    name: "Coral Bandhani",
+    size: "M - L",
+    color: "Coral & Gold",
+    price: "$95",
+    deposit: "$100",
+    available: true,
+    image: img3
+  },
+  {
+    id: "RR-008",
+    name: "Wine Velvet Mirror",
+    size: "S - M - L",
+    color: "Wine",
+    price: "$105",
+    deposit: "$120",
+    available: true,
+    image: img7
+  },
+  {
+    id: "RR-009",
+    name: "White Wedding Panel",
+    size: "M - L",
+    color: "White & Gold",
+    price: "$130",
+    deposit: "$150",
+    available: true,
+    image: img10
+  },
+  {
+    id: "RR-010",
+    name: "Classic Two-Tone",
+    size: "S - M",
+    color: "Multi",
+    price: "$88",
+    deposit: "$100",
+    available: true,
+    image: img1
   }
 ];
 
