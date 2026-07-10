@@ -8,8 +8,12 @@ import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import { Button } from '@/components/ui/button';
 
-// Import the local image from the Final folder in the project root
+// Import local images from the Final folder in the project root
 import localImg from '../../Final/local-img.png';
+import img7 from '../../Final/RW-MRR-021.png';
+import img10 from '../../Final/WW-PTC-031.png';
+import img2 from '../../Final/BB-PTC-021.png';
+import img4 from '../../Final/GR-FLR-040.png';
 
 const Index = () => {
   return (
@@ -79,13 +83,13 @@ const Index = () => {
             </div>
             
             <div className="grid grid-cols-2 gap-6">
-              <div className="space-y-6 pt-12">
-                <img src="https://images.unsplash.com/photo-1610030469668-935142b96fe4?auto=format&fit=crop&q=80&w=600" className="rounded-[2rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700" alt="Detail 1" />
-                <img src="https://images.unsplash.com/photo-1595910129103-57b047393602?auto=format&fit=crop&q=80&w=600" className="rounded-[2rem] shadow-2xl" alt="Detail 2" />
-              </div>
               <div className="space-y-6">
-                <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&q=80&w=600" className="rounded-[2rem] shadow-2xl" alt="Detail 3" />
-                <img src="https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&q=80&w=600" className="rounded-[2rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700" alt="Detail 4" />
+                <img src={img2} className="rounded-[2rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700 aspect-[3/4] object-cover w-full" alt="Heritage Detail 1" />
+                <img src={img7} className="rounded-[2rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700 aspect-[3/4] object-cover w-full" alt="Heritage Detail 3" />
+              </div>
+              <div className="space-y-6 pt-12">
+                <img src={img4} className="rounded-[2rem] shadow-2xl aspect-[3/4] object-cover w-full" alt="Heritage Detail 2" />
+                <img src={img10} className="rounded-[2rem] shadow-2xl aspect-[3/4] object-cover w-full" alt="Heritage Detail 4" />
               </div>
             </div>
           </div>
