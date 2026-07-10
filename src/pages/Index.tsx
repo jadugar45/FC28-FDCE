@@ -17,7 +17,7 @@ const Index = () => {
       <section className="relative h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/local-img.png" 
+            src="/Final/local-img.png" 
             alt="Luxury Gujarati Chaniya Choli with Heritage Embroidery" 
             className="w-full h-full object-cover scale-105 animate-slow-zoom"
           />

@@ -17,7 +17,7 @@ const outfits = [
     price: "$85",
     deposit: "$100",
     available: true,
-    image: "/local-img-3.png"
+    image: "/Final/local-img-3.png"
   },
   {
     id: "RR-002",
@@ -27,7 +27,7 @@ const outfits = [
     price: "$95",
     deposit: "$100",
     available: true,
-    image: "/local-img-2.png"
+    image: "/Final/local-img-2.png"
   },
   {
     id: "RR-003",
