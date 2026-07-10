@@ -27,7 +27,7 @@ const outfits = [
     price: "$95",
     deposit: "$100",
     available: true,
-    image: "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=800"
+    image: "dyad-media://media/peaceful-meerkat-crawl/.dyad/media/74b8f862701f6b7a0e1af21c64aecd6cbee03bc5439048473ebd6c40a1eaa437.png"
   },
   {
     id: "RR-003",
