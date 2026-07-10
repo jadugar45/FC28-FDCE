@@ -8,6 +8,10 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Info, ArrowUpRight } from 'lucide-react';
 
+// Import local images from the Final folder in the project root
+import localImg2 from '../../Final/local-img-2.png';
+import localImg3 from '../../Final/local-img-3.png';
+
 const outfits = [
   {
     id: "RR-001",
@@ -17,7 +21,7 @@ const outfits = [
     price: "$85",
     deposit: "$100",
     available: true,
-    image: "/Final/local-img-3.png"
+    image: localImg3
   },
   {
     id: "RR-002",
@@ -27,7 +31,7 @@ const outfits = [
     price: "$95",
     deposit: "$100",
     available: true,
-    image: "/Final/local-img-2.png"
+    image: localImg2
   },
   {
     id: "RR-003",

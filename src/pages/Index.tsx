@@ -8,6 +8,9 @@ import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import { Button } from '@/components/ui/button';
 
+// Import the local image from the Final folder in the project root
+import localImg from '../../Final/local-img.png';
+
 const Index = () => {
   return (
     <div className="min-h-screen flex flex-col bg-background">
@@ -17,7 +20,7 @@ const Index = () => {
       <section className="relative h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/Final/local-img.png" 
+            src={localImg} 
             alt="Luxury Gujarati Chaniya Choli with Heritage Embroidery" 
             className="w-full h-full object-cover scale-105 animate-slow-zoom"
           />
