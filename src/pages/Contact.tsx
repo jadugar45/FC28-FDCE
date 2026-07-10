@@ -4,10 +4,12 @@ import React from 'react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
-import { MessageCircle, Phone, Instagram, MapPin, QrCode } from 'lucide-react';
+import { MessageCircle, Phone, Instagram, MapPin, QrCode, Clock } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const Contact = () => {
+  const whatsappUrl = "https://wa.me/15482554545?text=Hi%20RangRasiya!%20%F0%9F%91%8B%20I'm%20interested%20in%20your%20Chaniya%20Choli%20collection.%20Could%20you%20please%20help%20me%20with%20the%20available%20options%3F";
+
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
@@ -32,7 +34,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-xs uppercase tracking-widest text-primary/40 font-bold mb-1">WhatsApp</p>
-                    <a href="https://wa.me/1234567890" className="text-xl font-medium hover:text-secondary transition-colors">+1 (234) 567-890</a>
+                    <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-xl font-medium hover:text-secondary transition-colors">+1 548 255 4545</a>
                   </div>
                 </div>
 
@@ -42,7 +44,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-xs uppercase tracking-widest text-primary/40 font-bold mb-1">Instagram</p>
-                    <a href="https://instagram.com" className="text-xl font-medium hover:text-secondary transition-colors">@rangrastiya</a>
+                    <a href="https://www.instagram.com/rangrasiyaofficial" target="_blank" rel="noopener noreferrer" className="text-xl font-medium hover:text-secondary transition-colors">@rangrasiyaofficial</a>
                   </div>
                 </div>
 
@@ -52,7 +54,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-xs uppercase tracking-widest text-primary/40 font-bold mb-1">Pickup Location</p>
-                    <p className="text-xl font-medium">Cambridge, Ontario (N1R Area)</p>
+                    <p className="text-xl font-medium">Kitchener, Waterloo, Cambridge</p>
                     <p className="text-sm text-primary/50 mt-1">Full address provided upon booking confirmation.</p>
                   </div>
                 </div>
@@ -67,7 +69,10 @@ const Contact = () => {
                   <div>
                     <h4 className="text-xl font-bold mb-2">Scan to Book</h4>
                     <p className="text-background/70 mb-4">Scan this QR code to instantly open a chat with us on WhatsApp.</p>
-                    <Button className="bg-secondary hover:bg-secondary/90 text-primary font-bold rounded-full">
+                    <Button 
+                      className="bg-secondary hover:bg-secondary/90 text-primary font-bold rounded-full"
+                      onClick={() => window.open(whatsappUrl, '_blank')}
+                    >
                       Open WhatsApp
                     </Button>
                   </div>
@@ -101,7 +106,5 @@ const Contact = () => {
     </div>
   );
 };
-
-import { Clock } from 'lucide-react';
 
 export default Contact;
