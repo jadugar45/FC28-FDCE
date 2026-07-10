@@ -17,7 +17,36 @@ const outfits = [
     price: "$85",
     deposit: "$100",
     available: true,
-    image: "dyad-media://media/peaceful-meerkat-crawl/.dyad/media/80b42e1f3950dbfedb3502a36f023355742eae890866fc26551c35c472ba0152.png"
+    image: "/local-img-3.png"
+  },
+  {
+    id: "RR-002",
+    name: "Emerald Heritage",
+    size: "S - M",
+    color: "Emerald Green",
+    price: "$95",
+    deposit: "$100",
+    available<dyad-write path="src/pages/Collection.tsx" description="Completing the Collection page with relative paths for local images.">
+"use client";
+
+import React from 'react';
+import Navbar from '@/components/Navbar';
+import Footer from '@/components/Footer';
+import WhatsAppButton from '@/components/WhatsAppButton';
+import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
+import { Info, ArrowUpRight } from 'lucide-react';
+
+const outfits = [
+  {
+    id: "RR-001",
+    name: "Royal Marwari Red",
+    size: "M - L (Adjustable)",
+    color: "Deep Red & Gold",
+    price: "$85",
+    deposit: "$100",
+    available: true,
+    image: "/local-img-3.png"
   },
   {
     id: "RR-002",
@@ -27,7 +56,7 @@ const outfits = [
     price: "$95",
     deposit: "$100",
     available: true,
-    image: "dyad-media://media/peaceful-meerkat-crawl/.dyad/media/74b8f862701f6b7a0e1af21c64aecd6cbee03bc5439048473ebd6c40a1eaa437.png"
+    image: "/local-img-2.png"
   },
   {
     id: "RR-003",
