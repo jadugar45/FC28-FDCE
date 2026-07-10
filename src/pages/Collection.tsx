@@ -26,35 +26,6 @@ const outfits = [
     color: "Emerald Green",
     price: "$95",
     deposit: "$100",
-    available<dyad-write path="src/pages/Collection.tsx" description="Completing the Collection page with relative paths for local images.">
-"use client";
-
-import React from 'react';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
-import WhatsAppButton from '@/components/WhatsAppButton';
-import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
-import { Info, ArrowUpRight } from 'lucide-react';
-
-const outfits = [
-  {
-    id: "RR-001",
-    name: "Royal Marwari Red",
-    size: "M - L (Adjustable)",
-    color: "Deep Red & Gold",
-    price: "$85",
-    deposit: "$100",
-    available: true,
-    image: "/local-img-3.png"
-  },
-  {
-    id: "RR-002",
-    name: "Emerald Heritage",
-    size: "S - M",
-    color: "Emerald Green",
-    price: "$95",
-    deposit: "$100",
     available: true,
     image: "/local-img-2.png"
   },
