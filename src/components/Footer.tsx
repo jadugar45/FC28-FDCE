@@ -30,14 +30,14 @@ const Footer = () => {
         <div className="space-y-4">
           <h4 className="text-[#e1c340] uppercase tracking-widest text-sm font-bold">Connect</h4>
           <div className="flex flex-col space-y-3">
-            <a href="https://instagram.com" className="flex items-center gap-2 hover:text-[#e1c340] transition-colors">
-              <Instagram size={18} /> @rangrasiya
+            <a href="https://www.instagram.com/rangrasiyaofficial" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-[#e1c340] transition-colors">
+              <Instagram size={18} /> @rangrasiyaofficial
             </a>
-            <a href="tel:+1234567890" className="flex items-center gap-2 hover:text-[#e1c340] transition-colors">
-              <Phone size={18} /> +1 (Ontario)
+            <a href="tel:+15482554545" className="flex items-center gap-2 hover:text-[#e1c340] transition-colors">
+              <Phone size={18} /> +1 548 255 4545
             </a>
             <div className="flex items-center gap-2 text-background/70">
-              <MapPin size={18} /> Cambridge, Kitchener, Waterloo & GTA
+              <MapPin size={18} /> Kitchener, Waterloo, Cambridge
             </div>
           </div>
         </div>
