@@ -4,6 +4,7 @@ import React from 'react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
+import { Gem, Award, Sparkles } from 'lucide-react';
 
 const About = () => {
   return (
@@ -15,11 +16,30 @@ const About = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
             <div className="relative order-2 lg:order-1">
               <div className="absolute -top-10 -left-10 w-full h-full border border-secondary/20 rounded-[3rem] z-0" />
-              <img 
-                src="https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&q=80&w=1200" 
-                alt="Heritage Craftsmanship" 
-                className="relative z-10 w-full h-[700px] object-cover rounded-[3rem] luxury-shadow"
-              />
+              
+              {/* CSS-only decorative panel replacing the hero image */}
+              <div className="relative z-10 w-full h-[700px] rounded-[3rem] luxury-shadow bg-primary overflow-hidden flex flex-col items-center justify-center text-center px-12">
+                <div className="mandala-bg absolute inset-0 opacity-[0.08]" />
+                <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-secondary/30" />
+                
+                <div className="relative z-10 space-y-8">
+                  <div className="w-20 h-20 mx-auto rounded-full bg-[#e1c340]/10 border border-[#e1c340]/40 flex items-center justify-center">
+                    <Gem size={32} className="text-[#e1c340]" />
+                  </div>
+                  <div className="flex items-center justify-center gap-4">
+                    <div className="w-8 h-[1px] bg-[#e1c340]" />
+                    <span className="text-[#e1c340] text-[10px] uppercase tracking-[0.5em] font-sans-alt font-bold">Est. Ontario</span>
+                    <div className="w-8 h-[1px] bg-[#e1c340]" />
+                  </div>
+                  <h3 className="text-4xl md:text-5xl font-bold text-white italic font-serif leading-tight">
+                    Rangrasiya
+                  </h3>
+                  <p className="text-background/60 text-sm uppercase tracking-[0.3em] font-sans-alt">
+                    Heritage Boutique
+                  </p>
+                </div>
+              </div>
+
               <div className="absolute -bottom-10 -right-10 bg-white p-10 rounded-[2rem] luxury-shadow z-20 hidden md:block max-w-xs">
                 <p className="text-primary italic text-lg leading-relaxed">
                   "Our mission is to preserve the soul of Gujarati craftsmanship while making luxury accessible."
@@ -59,6 +79,25 @@ const About = () => {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Values Strip - CSS only, replaces need for imagery */}
+      <section className="py-24 px-6 bg-white border-y border-secondary/10">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+          {[
+            { icon: <Gem size={26} />, title: "Handpicked Quality", desc: "Every piece vetted for authenticity, fabric integrity, and craftsmanship." },
+            { icon: <Award size={26} />, title: "Trusted Heritage", desc: "Designs rooted in generations of Gujarati textile tradition." },
+            { icon: <Sparkles size={26} />, title: "Effortless Elegance", desc: "Making luxury ethnic wear accessible for every celebration." }
+          ].map((item, i) => (
+            <div key={i} className="text-center space-y-6 px-6">
+              <div className="w-16 h-16 mx-auto rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+                {item.icon}
+              </div>
+              <h3 className="text-lg font-bold text-primary uppercase tracking-widest">{item.title}</h3>
+              <p className="text-primary/50 font-light leading-relaxed">{item.desc}</p>
+            </div>
+          ))}
         </div>
       </section>
 

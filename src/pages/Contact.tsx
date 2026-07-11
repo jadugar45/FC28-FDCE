@@ -4,7 +4,7 @@ import React from 'react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
-import { MessageCircle, Phone, Instagram, MapPin, QrCode, Clock } from 'lucide-react';
+import { MessageCircle, Instagram, MapPin, Clock, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const Contact = () => {
@@ -17,7 +17,8 @@ const Contact = () => {
       <section className="py-20 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-5xl font-bold text-primary mb-4">Get in Touch</h1>
+            <span className="text-secondary text-[10px] uppercase tracking-[0.5em] font-bold">Reach Out</span>
+            <h1 className="text-4xl md:text-5xl font-bold text-primary mt-4 mb-4">Get in Touch</h1>
             <p className="text-primary/60">We'd love to help you find your perfect Navratri outfit.</p>
             <div className="w-24 h-1 bg-secondary mx-auto mt-6" />
           </div>
@@ -62,15 +63,15 @@ const Contact = () => {
 
               <div className="bg-primary text-background p-10 rounded-[3rem] relative overflow-hidden">
                 <div className="mandala-bg absolute inset-0" />
-                <div className="relative z-10 flex flex-col md:flex-row items-center gap-8">
-                  <div className="bg-white p-4 rounded-2xl">
-                    <QrCode size={120} className="text-primary" />
+                <div className="relative z-10 flex flex-col items-center text-center gap-6">
+                  <div className="w-16 h-16 rounded-full bg-[#e1c340]/10 border border-[#e1c340]/40 flex items-center justify-center">
+                    <MessageCircle size={28} className="text-[#e1c340]" />
                   </div>
                   <div>
-                    <h4 className="text-xl font-bold mb-2">Scan to Book</h4>
-                    <p className="text-background/70 mb-4">Scan this QR code to instantly open a chat with us on WhatsApp.</p>
+                    <h4 className="text-xl font-bold mb-2">Tap to Book</h4>
+                    <p className="text-background/70 mb-6 max-w-sm">Instantly open a chat with us on WhatsApp to check availability and book your outfit.</p>
                     <Button 
-                      className="bg-secondary hover:bg-secondary/90 text-primary font-bold rounded-full"
+                      className="bg-secondary hover:bg-secondary/90 text-primary font-bold rounded-full px-10 py-6 uppercase tracking-widest text-xs"
                       onClick={() => window.open(whatsappUrl, '_blank')}
                     >
                       Open WhatsApp
@@ -80,15 +81,22 @@ const Contact = () => {
               </div>
             </div>
 
-            {/* Map / Image Placeholder */}
-            <div className="h-full min-h-[500px] bg-secondary/5 rounded-[3rem] border border-secondary/20 overflow-hidden relative">
-              <img 
-                src="https://images.unsplash.com/photo-1524492459426-03029606294f?auto=format&fit=crop&q=80&w=1000" 
-                alt="Boutique Interior" 
-                className="w-full h-full object-cover opacity-80"
-              />
-              <div className="absolute inset-0 bg-primary/20 flex items-center justify-center p-12 text-center">
-                <div className="bg-white/90 backdrop-blur-sm p-8 rounded-3xl max-w-sm">
+            {/* CSS-only decorative panel replacing the map/image */}
+            <div className="h-full min-h-[500px] rounded-[3rem] border border-secondary/20 overflow-hidden relative bg-primary flex items-center justify-center p-12">
+              <div className="mandala-bg absolute inset-0 opacity-[0.08]" />
+              <div className="absolute inset-0 bg-gradient-to-b from-primary via-primary to-secondary/20" />
+              
+              <div className="relative z-10 text-center space-y-8">
+                <div className="w-20 h-20 mx-auto rounded-full bg-[#e1c340]/10 border border-[#e1c340]/40 flex items-center justify-center">
+                  <Sparkles size={32} className="text-[#e1c340]" />
+                </div>
+                <div className="flex items-center justify-center gap-4">
+                  <div className="w-8 h-[1px] bg-[#e1c340]" />
+                  <span className="text-[#e1c340] text-[10px] uppercase tracking-[0.5em] font-sans-alt font-bold">Private Viewing</span>
+                  <div className="w-8 h-[1px] bg-[#e1c340]" />
+                </div>
+
+                <div className="bg-white/95 backdrop-blur-sm p-8 rounded-3xl max-w-sm mx-auto">
                   <h4 className="text-2xl font-bold text-primary mb-4">Visit Our Home Boutique</h4>
                   <p className="text-primary/70 mb-6">We offer private viewing appointments for serious inquiries. Book your slot via WhatsApp.</p>
                   <div className="flex items-center justify-center gap-2 text-secondary font-bold">
