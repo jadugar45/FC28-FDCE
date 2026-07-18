@@ -8,12 +8,12 @@ import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import { Button } from '@/components/ui/button';
 
-// Import local images from the Final folder in the project root
-import localImg from '../../Final/local-img.png';
-import img7 from '../../Final/RW-MRR-021.png';
-import img10 from '../../Final/WW-PTC-031.png';
-import img2 from '../../Final/BB-PTC-021.png';
-import img4 from '../../Final/GR-FLR-040.png';
+// Import images from the Website folder in the project root
+import heroImg from '../../Website/WW-PTC-021/1.png';
+import img2 from '../../Website/BB-PTC-049/1.png';
+import img4 from '../../Website/GR-FLR-067/1.png';
+import img7 from '../../Website/RW-MRR-002/1.png';
+import img10 from '../../Website/RR-GMT-022/1.png';
 
 const Index = () => {
   return (
@@ -24,7 +24,7 @@ const Index = () => {
       <section className="relative h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src={localImg} 
+            src={heroImg} 
             alt="Luxury Gujarati Chaniya Choli with Heritage Embroidery" 
             className="w-full h-full object-cover scale-105 animate-slow-zoom"
           />

@@ -1,90 +1,48 @@
 "use client";
 
 import React from 'react';
+import { Link } from 'react-router-dom';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Info, ArrowUpRight } from 'lucide-react';
+import { Info, ArrowUpRight, Images } from 'lucide-react';
 
-// Import local images from the Final folder in the project root
-import img1 from '../../Final/2.1.png';
-import img2 from '../../Final/BB-PTC-021.png';
-import img3 from '../../Final/BW-PTC-006.png';
-import img4 from '../../Final/GR-FLR-040.png';
-import img5 from '../../Final/RR-MRR-010.png';
-import img6 from '../../Final/RR-PTC-016.png';
-import img7 from '../../Final/RW-MRR-021.png';
-import img8 from '../../Final/RW-PTC-042.png';
-import img9 from '../../Final/WB-MRR-011.png';
-import img10 from '../../Final/WW-PTC-031.png';
+// Import thumbnail (image 1) from each outfit folder in the Website folder at project root
+import bbKtc052 from '../../Website/BB-KTC-052/1.png';
+import bbPtc049 from '../../Website/BB-PTC-049/1.png';
+import grFlr067 from '../../Website/GR-FLR-067/1.png';
+import roPtc003 from '../../Website/RO-PTC-003/1.png';
+import rrGmt022 from '../../Website/RR-GMT-022/1.png';
+import rrMrr042 from '../../Website/RR-MRR-042/1.png';
+import rrPtc026 from '../../Website/RR-PTC-026/1.png';
+import rwMrr002 from '../../Website/RW-MRR-002/1.png';
+import rwPtc056 from '../../Website/RW-PTC-056/1.png';
+import wbMrr007 from '../../Website/WB-MRR-007/1.png';
+import wbPtc037 from '../../Website/WB-PTC-037/1.png';
+import wwPtc021 from '../../Website/WW-PTC-021/1.png';
 
 const outfits = [
-  {
-    id: "RR-001",
-    name: "Royal Marwari Red",
-    size: "M - L (Adjustable)",
-    color: "Deep Red & Gold",
-    price: "$85",
-    deposit: "$100",
-    available: true,
-    image: img6
-  },
-  {
-    id: "RR-002",
-    name: "Emerald Heritage",
-    size: "S - M",
-    color: "Emerald Green",
-    price: "$95",
-    deposit: "$100",
-    available: true,
-    image: img2
-  },
-  {
-    id: "RR-003",
-    name: "Midnight Mirror Work",
-    size: "L - XL",
-    color: "Navy Blue",
-    price: "$110",
-    deposit: "$150",
-    available: false,
-    image: img8
-  },
-  {
-    id: "RR-004",
-    name: "Saffron Sunset",
-    size: "M",
-    color: "Mustard Yellow",
-    price: "$80",
-    deposit: "$100",
-    available: true,
-    image: img4
-  },
-  {
-    id: "RR-005",
-    name: "Vintage Ivory",
-    size: "S - M",
-    color: "Ivory & Multi",
-    price: "$120",
-    deposit: "$150",
-    available: true,
-    image: img9
-  },
-  {
-    id: "RR-006",
-    name: "Pink Peony",
-    size: "M - L",
-    color: "Rani Pink",
-    price: "$90",
-    deposit: "$100",
-    available: true,
-    image: img5
-  }
+  { id: "BB-KTC-052", name: "Royal Kutchi", fit: "Custom Fit Available", available: true, image: bbKtc052 },
+  { id: "BB-PTC-049", name: "Gamthi Resham", fit: "Custom Fit Available", available: true, image: bbPtc049 },
+  { id: "GR-FLR-067", name: "Rasika Kalamkari", fit: "Custom Fit Available", available: true, image: grFlr067 },
+  { id: "RO-PTC-003", name: "Rajwadi Maya", fit: "Custom Fit Available", available: true, image: roPtc003 },
+  { id: "RR-GMT-022", name: "Rajkumari Dhoti", fit: "Custom Fit Available", available: true, image: rrGmt022 },
+  { id: "RR-MRR-042", name: "Gamthi Mehroon", fit: "Custom Fit Available", available: true, image: rrMrr042 },
+  { id: "RR-PTC-026", name: "Zardozi Resham", fit: "Custom Fit Available", available: true, image: rrPtc026 },
+  { id: "RW-MRR-002", name: "Kutchi Abhala", fit: "Custom Fit Available", available: true, image: rwMrr002 },
+  { id: "RW-PTC-056", name: "Noor Gamthi", fit: "Custom Fit Available", available: true, image: rwPtc056 },
+  { id: "WB-MRR-007", name: "Patch Kalakari", fit: "Custom Fit Available", available: true, image: wbMrr007 },
+  { id: "WB-PTC-037", name: "Indigo Eclipse", fit: "Custom Fit Available", available: true, image: wbPtc037 },
+  { id: "WW-PTC-021", name: "Lucknowi Charm", fit: "Custom Fit Available", available: true, image: wwPtc021 }
 ];
 
 const Collection = () => {
   const customWhatsAppUrl = "https://wa.me/15482554545";
+
+  const getWhatsAppMessage = (outfitName: string, outfitId: string) =>
+    `Hello RangRasiya! 👋 I'm interested in the Chaniya Choli (${outfitName} - ${outfitId}). Could you please share its availability and booking details? Thank you!`;
 
   return (
     <div className="min-h-screen flex flex-col bg-background">
@@ -109,7 +67,7 @@ const Collection = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-20">
             {outfits.map((outfit) => (
               <div key={outfit.id} className="group flex flex-col space-y-6">
-                <div className="relative aspect-[3/4] overflow-hidden rounded-[2.5rem] luxury-shadow">
+                <Link to={`/collection/${outfit.id}`} className="relative aspect-[3/4] overflow-hidden rounded-[2.5rem] luxury-shadow block">
                   <img 
                     src={outfit.image} 
                     alt={outfit.name} 
@@ -121,42 +79,32 @@ const Collection = () => {
                     </Badge>
                   </div>
                   <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
-                    <Button 
-                      className="bg-white text-primary hover:bg-secondary hover:text-white rounded-full px-8 py-6 font-bold uppercase tracking-widest text-xs transition-all duration-500 translate-y-4 group-hover:translate-y-0"
-                      onClick={() => window.open(`${customWhatsAppUrl}?text=I'm interested in renting ${outfit.name} (${outfit.id})`, '_blank')}
-                    >
-                      Quick Inquiry
-                    </Button>
+                    <span className="bg-white text-primary rounded-full px-8 py-3 font-bold uppercase tracking-widest text-xs transition-all duration-500 translate-y-4 group-hover:translate-y-0 flex items-center gap-2">
+                      <Images size={14} /> View All Images
+                    </span>
                   </div>
-                </div>
+                </Link>
                 
                 <div className="space-y-4 px-2">
-                  <div className="flex justify-between items-start">
-                    <div>
-                      <p className="text-[10px] uppercase tracking-[0.3em] text-secondary font-bold mb-1">{outfit.id}</p>
-                      <h3 className="text-2xl font-bold text-primary group-hover:text-secondary transition-colors duration-300">{outfit.name}</h3>
-                    </div>
-                    <p className="text-2xl font-bold text-primary">{outfit.price}</p>
+                  <div>
+                    <p className="text-[10px] uppercase tracking-[0.3em] text-secondary font-bold mb-1">{outfit.id}</p>
+                    <h3 className="text-2xl font-bold text-primary group-hover:text-secondary transition-colors duration-300">{outfit.name}</h3>
                   </div>
                   
-                  <div className="grid grid-cols-2 gap-6 py-4 border-y border-secondary/10">
-                    <div className="space-y-1">
-                      <p className="text-[9px] uppercase tracking-widest text-primary/40 font-bold">Size</p>
-                      <p className="text-sm font-medium text-primary/70">{outfit.size}</p>
-                    </div>
-                    <div className="space-y-1">
-                      <p className="text-[9px] uppercase tracking-widest text-primary/40 font-bold">Security</p>
-                      <p className="text-sm font-medium text-primary/70">{outfit.deposit}</p>
-                    </div>
+                  <div className="py-4 border-y border-secondary/10">
+                    <p className="text-[9px] uppercase tracking-widest text-primary/40 font-bold">Fit</p>
+                    <p className="text-sm font-medium text-primary/70">{outfit.fit}</p>
                   </div>
 
                   <Button 
+                    asChild
                     variant="ghost"
                     className="w-full group/btn flex items-center justify-between text-primary/60 hover:text-primary p-0 h-auto"
-                    onClick={() => window.open(`${customWhatsAppUrl}?text=I'm interested in renting ${outfit.name} (${outfit.id})`, '_blank')}
                   >
-                    <span className="text-[10px] uppercase tracking-[0.3em] font-bold">Book on WhatsApp</span>
-                    <ArrowUpRight size={16} className="group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1 transition-transform" />
+                    <Link to={`/collection/${outfit.id}`}>
+                      <span className="text-[10px] uppercase tracking-[0.3em] font-bold">View All Images</span>
+                      <ArrowUpRight size={16} className="group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1 transition-transform" />
+                    </Link>
                   </Button>
                 </div>
               </div>
