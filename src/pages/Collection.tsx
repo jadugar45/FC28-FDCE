@@ -24,18 +24,18 @@ import wbPtc037 from '../../Website/WB-PTC-037/1.png';
 import wwPtc021 from '../../Website/WW-PTC-021/1.png';
 
 const outfits = [
-  { id: "BB-KTC-052", name: "Royal Kutchi", fit: "Custom Fit Available", available: true, image: bbKtc052 },
-  { id: "BB-PTC-049", name: "Gamthi Resham", fit: "Custom Fit Available", available: true, image: bbPtc049 },
-  { id: "GR-FLR-067", name: "Rasika Kalamkari", fit: "Custom Fit Available", available: true, image: grFlr067 },
-  { id: "RO-PTC-003", name: "Rajwadi Maya", fit: "Custom Fit Available", available: true, image: roPtc003 },
-  { id: "RR-GMT-022", name: "Rajkumari Dhoti", fit: "Custom Fit Available", available: true, image: rrGmt022 },
-  { id: "RR-MRR-042", name: "Gamthi Mehroon", fit: "Custom Fit Available", available: true, image: rrMrr042 },
-  { id: "RR-PTC-026", name: "Zardozi Resham", fit: "Custom Fit Available", available: true, image: rrPtc026 },
-  { id: "RW-MRR-002", name: "Kutchi Abhala", fit: "Custom Fit Available", available: true, image: rwMrr002 },
-  { id: "RW-PTC-056", name: "Noor Gamthi", fit: "Custom Fit Available", available: true, image: rwPtc056 },
-  { id: "WB-MRR-007", name: "Patch Kalakari", fit: "Custom Fit Available", available: true, image: wbMrr007 },
-  { id: "WB-PTC-037", name: "Indigo Eclipse", fit: "Custom Fit Available", available: true, image: wbPtc037 },
-  { id: "WW-PTC-021", name: "Lucknowi Charm", fit: "Custom Fit Available", available: true, image: wwPtc021 }
+  { id: "BB-KTC-052", name: "Royal Kutchi", fit: "Custom Fit Available", price: "$55", available: true, image: bbKtc052 },
+  { id: "BB-PTC-049", name: "Gamthi Resham", fit: "Custom Fit Available", price: "$45", available: true, image: bbPtc049 },
+  { id: "GR-FLR-067", name: "Rasika Kalamkari", fit: "Custom Fit Available", price: "$60", available: true, image: grFlr067 },
+  { id: "RO-PTC-003", name: "Rajwadi Maya", fit: "Custom Fit Available", price: "$45", available: true, image: roPtc003 },
+  { id: "RR-GMT-022", name: "Rajkumari Dhoti", fit: "Custom Fit Available", price: "$50", available: true, image: rrGmt022 },
+  { id: "RR-MRR-042", name: "Gamthi Mehroon", fit: "Custom Fit Available", price: "$55", available: true, image: rrMrr042 },
+  { id: "RR-PTC-026", name: "Zardozi Resham", fit: "Custom Fit Available", price: "$60", available: true, image: rrPtc026 },
+  { id: "RW-MRR-002", name: "Kutchi Abhala", fit: "Custom Fit Available", price: "$55", available: true, image: rwMrr002 },
+  { id: "RW-PTC-056", name: "Noor Gamthi", fit: "Custom Fit Available", price: "$55", available: true, image: rwPtc056 },
+  { id: "WB-MRR-007", name: "Patch Kalakari", fit: "Custom Fit Available", price: "$45", available: true, image: wbMrr007 },
+  { id: "WB-PTC-037", name: "Indigo Eclipse", fit: "Custom Fit Available", price: "$45", available: true, image: wbPtc037 },
+  { id: "WW-PTC-021", name: "Lucknowi Charm", fit: "Custom Fit Available", price: "$50", available: true, image: wwPtc021 }
 ];
 
 const Collection = () => {
@@ -86,9 +86,12 @@ const Collection = () => {
                 </Link>
                 
                 <div className="space-y-4 px-2">
-                  <div>
-                    <p className="text-[10px] uppercase tracking-[0.3em] text-secondary font-bold mb-1">{outfit.id}</p>
-                    <h3 className="text-2xl font-bold text-primary group-hover:text-secondary transition-colors duration-300">{outfit.name}</h3>
+                  <div className="flex justify-between items-start">
+                    <div>
+                      <p className="text-[10px] uppercase tracking-[0.3em] text-secondary font-bold mb-1">{outfit.id}</p>
+                      <h3 className="text-2xl font-bold text-primary group-hover:text-secondary transition-colors duration-300">{outfit.name}</h3>
+                    </div>
+                    <p className="text-2xl font-bold text-primary">{outfit.price}</p>
                   </div>
                   
                   <div className="py-4 border-y border-secondary/10">

@@ -15,7 +15,6 @@ const imageModules = import.meta.glob('../../Website/*/*.png', { eager: true, im
 const outfitImages: Record<string, string[]> = {};
 
 Object.entries(imageModules).forEach(([path, src]) => {
-  // path looks like: ../../Website/BB-KTC-052/3.png
   const match = path.match(/Website\/([^/]+)\/(\d+)\.png$/);
   if (match) {
     const [, code, num] = match;
@@ -24,20 +23,20 @@ Object.entries(imageModules).forEach(([path, src]) => {
   }
 });
 
-// Name lookup by item code
-const outfitNames: Record<string, string> = {
-  "BB-KTC-052": "Royal Kutchi",
-  "BB-PTC-049": "Gamthi Resham",
-  "GR-FLR-067": "Rasika Kalamkari",
-  "RO-PTC-003": "Rajwadi Maya",
-  "RR-GMT-022": "Rajkumari Dhoti",
-  "RR-MRR-042": "Gamthi Maroon",
-  "RR-PTC-026": "Zardozi Resham",
-  "RW-MRR-002": "Kutchi Abhala",
-  "RW-PTC-056": "Noor Gamthi",
-  "WB-MRR-007": "Patch Kalakari",
-  "WB-PTC-037": "Indigo Eclipse",
-  "WW-PTC-021": "Lucknowi Charm",
+// Name and price lookup by item code
+const outfitDetails: Record<string, { name: string; price: string }> = {
+  "BB-KTC-052": { name: "Royal Kutchi", price: "$55" },
+  "BB-PTC-049": { name: "Gamthi Resham", price: "$45" },
+  "GR-FLR-067": { name: "Rasika Kalamkari", price: "$60" },
+  "RO-PTC-003": { name: "Rajwadi Maya", price: "$45" },
+  "RR-GMT-022": { name: "Rajkumari Dhoti", price: "$50" },
+  "RR-MRR-042": { name: "Gamthi Mehroon", price: "$55" },
+  "RR-PTC-026": { name: "Zardozi Resham", price: "$60" },
+  "RW-MRR-002": { name: "Kutchi Abhala", price: "$55" },
+  "RW-PTC-056": { name: "Noor Gamthi", price: "$55" },
+  "WB-MRR-007": { name: "Patch Kalakari", price: "$45" },
+  "WB-PTC-037": { name: "Indigo Eclipse", price: "$45" },
+  "WW-PTC-021": { name: "Lucknowi Charm", price: "$50" },
 };
 
 const customWhatsAppUrl = "https://wa.me/15482554545";
@@ -47,7 +46,9 @@ const ProductDetail = () => {
   const [activeIndex, setActiveIndex] = useState(0);
 
   const images = id ? (outfitImages[id] || []).filter(Boolean) : [];
-  const name = id ? outfitNames[id] || id : '';
+  const details = id ? outfitDetails[id] : undefined;
+  const name = details?.name || id || '';
+  const price = details?.price || '';
 
   if (!id || images.length === 0) {
     return (
@@ -139,10 +140,13 @@ const ProductDetail = () => {
             <div className="space-y-8 lg:pt-4">
               <div className="space-y-3">
                 <span className="text-secondary text-[10px] uppercase tracking-[0.5em] font-bold">Heritage Ensemble</span>
-                <h1 className="text-4xl md:text-5xl font-bold text-primary">{name}</h1>
+                <div className="flex items-start justify-between gap-4 flex-wrap">
+                  <h1 className="text-4xl md:text-5xl font-bold text-primary">{name}</h1>
+                  <p className="text-3xl md:text-4xl font-bold text-primary">{price}</p>
+                </div>
                 <p className="text-primary/40 text-sm uppercase tracking-[0.2em] font-sans-alt font-bold">{id}</p>
                 <p className="text-primary/50 text-lg font-light leading-relaxed">
-                  A handpicked piece from our curated 2026 collection. Contact us on WhatsApp for pricing, sizing, and availability.
+                  A handpicked piece from our curated 2026 collection. Contact us on WhatsApp for sizing and availability.
                 </p>
               </div>
 
@@ -159,14 +163,14 @@ const ProductDetail = () => {
                 </Button>
               </div>
 
-           <div className="pt-6 border-t border-secondary/10">
-  	      <div className="space-y-1">
-                <p className="text-[9px] uppercase tracking-widest text-primary/40 font-bold">
-                Item Code
-                </p>
-              <p className="text-sm font-medium text-primary/70">{id}</p>
-           </div>
-           </div>
+              <div className="pt-6 border-t border-secondary/10">
+                <div className="space-y-1">
+                  <p className="text-[9px] uppercase tracking-widest text-primary/40 font-bold">
+                    Item Code
+                  </p>
+                  <p className="text-sm font-medium text-primary/70">{id}</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
